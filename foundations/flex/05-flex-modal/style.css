@@ -23,6 +23,7 @@ body {
   display: flex;
   padding: 16px;
   justify-content: space-around;
+  gap: 16px;
 }
 
 .icon {
@@ -37,8 +38,6 @@ body {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  margin-inline-start: 8px;
-  margin-inline-end: 8px;
 }
 
 .close-button {
@@ -81,9 +80,14 @@ button.cancel {
 .header {
     display: flex;
     justify-content: space-between;
+    margin-bottom: 16px;
 }
 
 .header-text {
     font-weight: bold;
     font-size: 1.2em;
+}
+
+.text {
+    margin-bottom: 8px;
 }
